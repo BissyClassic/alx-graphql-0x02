@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@apollo/client": "^4.0.7",
+    "@types/graphql": "^14.2.3",
+    "graphql": "^16.11.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2"
+  }
+}
